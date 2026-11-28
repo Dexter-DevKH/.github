@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:000000,100:a371f7&text=Dexter%20%E3%82%B7&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Backend%20Developer%2FFiveM%20Developer&descSize=22&descColor=FFFFFF&descAlignY=65"
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:000000,100:a371f7&text=Dexter%20%E3%82%B7&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Backend%20Developer%20%7C%20iOS%20Tweaks%20%7C%20FiveM%20Developer&descSize=20&descColor=FFFFFF&descAlignY=65"
     width="100%" />
 
 <div align="center">
@@ -11,14 +11,13 @@
 
 ## 💫 About Me
 
-I am a passionate **Backend Developer** and **FiveM Script Developer** dedicated to building scalable server-side
-architectures, robust APIs, and highly optimized multiplayer gaming experiences. I thrive on solving complex logic
-problems and micro-optimizing performance.
+I am a passionate **Backend Developer**, **iOS Tweak Builder**, and **FiveM Script Developer** dedicated to building
+scalable server-side architectures, automated CI/CD build pipelines, and high-performance tools.
 
-- 🔭 **Current Focus:** Advanced FiveM framework architecture & high-load backend systems.
-- ⚡ **Superpowers:** Writing clean, modular code and optimizing database queries.
-- 🤝 **Collaboration:** Open to backend engineering roles and custom FiveM script commissions.
-- 💬 **Ask me about:** Node.js, Luau/Lua optimization, database design, and server DevOps.
+- 🔭 **Current Focus:** Serverless automation on Cloudflare Workers, iOS IPA build pipelines, and FiveM systems.
+- ⚡ **Superpowers:** Clean modular code, automated GitHub Actions workflows, and database optimization.
+- 🤝 **Collaboration:** Open to backend engineering roles and custom FiveM / automation commissions.
+- 💬 **Ask me about:** Node.js, TypeScript, Bun, Cloudflare Workers, Lua/Luau, and Telegram Bot APIs.
 
 ---
 
@@ -32,8 +31,9 @@ problems and micro-optimizing performance.
 ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white)
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 
-### ⚙️ Backend & Frameworks
+### ⚙️ Backend, Runtime & Frameworks
 ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+![Bun](https://img.shields.io/badge/Bun-%23000000.svg?style=for-the-badge&logo=bun&logoColor=white)
 ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
 ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
@@ -45,11 +45,26 @@ problems and micro-optimizing performance.
 ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
 
 ### 🚀 DevOps, Cloud & Tools
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Google
-Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| [**DTLite**](https://github.com/Dexter-DevKH/DTLite) | Customized YouTube iOS tweak & automated GitHub Actions IPA builder | Objective-C / Logos, Actions |
+| [**DTKACE**](https://github.com/Dexter-DevKH/DTKACE) | Feature-rich YouTube iOS tweak build pipeline | Objective-C / Logos, Actions |
+| [**DTMusicUltimate**](https://github.com/Dexter-DevKH/DTMusicUltimate) | YouTube Music iOS tweak & automated IPA release workflow | Objective-C / Logos, Actions |
+| [**dexter-sources**](https://github.com/Dexter-DevKH/dexter-sources) | Automated AltStore / SideStore repo source & web directory | TypeScript, Bun |
+| [**AutoQuestComplete**](https://github.com/Dexter-DevKH/AutoQuestComplete) | Discord Quest automation plugin for BetterDiscord & Sunbird | JavaScript |
+| [**anisette-servers**](https://github.com/Dexter-DevKH/anisette-servers) | Public Anisette V3 server list for SideStore | GitHub Pages |
+| [**dexter-server**](https://github.com/Dexter-DevKH/dexter-server) | Automated Anisette V3 server Docker image builder | Docker, Actions |
 
 ---
 
@@ -80,16 +95,16 @@ Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badg
         alt="Dexter's GitHub Trophies" />
 </p>
 
-## 🥷 Git Contribution Contribution Game
+## 🥷 Git Contribution Game
 
 <p align="center">
     <picture>
         <source media="(prefers-color-scheme: dark)"
-            srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake-dark.svg" />
+            srcset="https://raw.githubusercontent.com/Dexter-DevKH/.github/output/github-snake-dark.svg" />
         <source media="(prefers-color-scheme: light)"
-            srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
+            srcset="https://raw.githubusercontent.com/Dexter-DevKH/.github/output/github-snake.svg" />
         <img alt="github-snake"
-            src="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg"
+            src="https://raw.githubusercontent.com/Dexter-DevKH/.github/output/github-snake.svg"
             width="100%" />
     </picture>
 </p>
@@ -97,5 +112,5 @@ Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badg
 ---
 
 <p align="center">
-    Created with 💜 by Dexter-DevKH
+    Created with 💜 by <a href="https://github.com/Dexter-DevKH">Dexter-DevKH</a>
 </p>
